@@ -1,0 +1,7 @@
+{
+  "name": "@getkizo/kizo-professional",
+  "version": "0.0.1",
+  "description": "Kizo sector for legal, accounting, and consulting",
+  "private": true,
+  "workspaces": ["apps/*", "modules/*", "packages/*", "adapters/*"]
+}
